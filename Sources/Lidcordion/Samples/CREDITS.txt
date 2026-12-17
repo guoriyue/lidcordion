@@ -1,0 +1,4 @@
+Hohner button accordion, recorded by Jeff Stauffer (November 2023).
+Sound bank by michael02022, with Piotr Barz, for the FreePats project.
+https://github.com/freepats/button-accordion-HN
+CC0 1.0, public domain. Files renamed to their midi note, nothing else changed.

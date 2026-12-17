@@ -1,0 +1,9 @@
+.build/
+*.app
+.DS_Store
+tools/lidangle
+
+# stays on my mac
+PROMPT-day2.md
+design/refs/
+design/audio/
