@@ -7,3 +7,8 @@ tools/lidangle
 PROMPT-day2.md
 design/refs/
 design/audio/
+
+# videos stay on my mac
+*.MOV
+*.mov
+*.mp4
